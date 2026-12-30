@@ -80,3 +80,6 @@ Desktop.ini
 **/obj/
 /Src/API/.config/dotnet-tools.json
 /Src/API/Properties/PublishProfiles
+
+# Local settings with real values
+Src/API/appsettings.Development.json
